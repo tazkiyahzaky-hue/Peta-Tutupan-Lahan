@@ -1,0 +1,4 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  publish = "qgis2web_2026_12_22-16_08_34_485040"
